@@ -26,7 +26,19 @@ const assetAllocation = {
   }
 };
 
-const ASSET_CLASS_1 =  {bonds: 80, stocks: 20 };
+const ASSET_CLASS_1 =  {
+  bonds: {
+    weight: 80,
+    funds: [{ isin: "LU0444605645", name: "", weight: 80 }]
+  },
+  stocks: {
+    weight: 20,
+    funds: [
+      { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 10 },
+      { isin: "LU0635178014", name: "ComStage MSCI Emerging Markets TRN UCITS ETF" , weight: 10 }
+    ]
+  },
+};
 const ASSET_CLASS_2 =  {bonds: 50, stocks: 50 };
 const ASSET_CLASS_3 =  {bonds: 40, stocks: 50, commodities: 10 };
 const ASSET_CLASS_4 =  {bonds: 20, stocks: 70, commodities: 10 };
