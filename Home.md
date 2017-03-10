@@ -70,7 +70,7 @@ const assetAllocation = portfolio => portfolio;
     commodities: {
       weight: 10,
       funds: [
-        { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 100 }
+        { isin: "DE000A0H0728", name: "iShares Diversified Commodity Swap UCITS ETF (DE)" , weight: 100 }
       ]
     }
   };
@@ -90,14 +90,14 @@ const assetAllocation = portfolio => portfolio;
     stocks: {
       weight: 70,
       funds: [
-        { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 50 },
-        { isin: "LU0635178014", name: "ComStage MSCI Emerging Markets TRN UCITS ETF" , weight: 50 }
+        { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 70 },
+        { isin: "LU0635178014", name: "ComStage MSCI Emerging Markets TRN UCITS ETF" , weight: 30 }
       ]
     },
     commodities: {
       weight: 10,
       funds: [
-        { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 100 }
+        { isin: "DE000A0H0728", name: "iShares Diversified Commodity Swap UCITS ETF (DE)" , weight: 100 }
       ]
     }
   };
@@ -117,8 +117,8 @@ const assetAllocation = portfolio => portfolio;
     stocks: {
       weight: 20,
       funds: [
-        { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 50 },
-        { isin: "LU0635178014", name: "ComStage MSCI Emerging Markets TRN UCITS ETF" , weight: 50 }
+        { isin: "LU0392494562", name: "ComStage MSCI World TRN UCITS ETF" , weight: 70 },
+        { isin: "LU0635178014", name: "ComStage MSCI Emerging Markets TRN UCITS ETF" , weight: 30 }
       ]
     },
   };
