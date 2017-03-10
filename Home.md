@@ -28,7 +28,7 @@ const assetAllocation = portfolio => portfolio;
   };
   // 50 50
   const ROB_FOLIO_2 =  {
-    name: "RobFolio 1",
+    name: "RobFolio 2",
     bonds: {
       weight: 50,
       funds: [
@@ -49,7 +49,7 @@ const assetAllocation = portfolio => portfolio;
   };
   // 40 50 10
   const ROB_FOLIO_3 =  {
-    name: "RobFolio 1",
+    name: "RobFolio 3",
     bonds: {
       weight: 40,
       funds: [
@@ -76,7 +76,7 @@ const assetAllocation = portfolio => portfolio;
   };
   // 20 70 10
   const ROB_FOLIO_4 =  {
-    name: "RobFolio 1",
+    name: "RobFolio 4",
     bonds: {
       weight: 20,
       funds: [
@@ -103,7 +103,7 @@ const assetAllocation = portfolio => portfolio;
   };
   // 20 80
   const ASSET_CLASS_5 =  {
-    name: "RobFolio 1",
+    name: "RobFolio 5",
     bonds: {
       weight: 80,
       funds: [
